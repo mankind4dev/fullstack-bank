@@ -1,0 +1,371 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.contain {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  width: 100%;
+  height: 100vh;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  width: 30%;
+  border: 2px solid #333;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.hidden {
+  display: none;
+}
+
+.box form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  width: 100%;
+  gap: 10px;
+}
+
+form input {
+  width: 100%;
+  font-size: 20px;
+  padding: 12px 8px;
+  outline: none;
+  border-radius: 5px;
+}
+
+.box h2 {
+  font-size: x-large;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.box button {
+  font-size: 20px;
+  padding: 12px 28px;
+  outline: none;
+  border-radius: 5px;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  background-color: green;
+  color: white;
+}
+
+button:hover {
+  background-color: rgb(2, 148, 2);
+}
+
+.bankDisplay {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.bankDisplay > .details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 500px;
+  border: solid 2px #333;
+  border-radius: 8px;
+}
+
+.header {
+  display: flex;
+  font-size: 24px;
+  align-items: center;
+  border-bottom: solid 2px #333;
+  width: 100%;
+  padding: 10px;
+}
+
+.header h3 {
+  width: 100%;
+  color: green;
+}
+
+marquee {
+  width: 100%;
+}
+
+.profile {
+  background-color: white;
+  padding: 10px;
+  border-bottom: solid 2px #333;
+}
+
+.profile .profileCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.profileCard .imgCard {
+  width: 100px;
+  height: 100px;
+}
+
+.imgCard img {
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+}
+
+.mainAcountBal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  margin: 5px 0 1rem 0;
+}
+
+.mainAcountBal .acctBal {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.mainAcountBal .acctDetail {
+  display: flex;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.accountAction {
+  display: flex;
+  gap: 5px;
+  width: 100%;
+}
+
+.accountAction .transferBtn {
+  display: flex;
+  align-items: center;
+  background-color: green;
+  color: white;
+  border-radius: 10px;
+  outline: none;
+  padding: 10px 5px;
+  border: none;
+  width: 100%;
+  font-size: 20px;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.okayBtn {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  background-color: green;
+  color: white;
+  border-radius: 10px;
+  outline: none;
+  padding: 10px 5px;
+  border: none;
+  width: 100%;
+  font-size: 20px;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.transferCancelBtn {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  background-color: red; 
+  color: #fff;
+  border-radius: 10px;
+  outline: none;
+  padding: 10px 5px;
+  border: none;
+  width: 100%;
+  font-size: 20px;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.transferCancelBtn:hover{
+  background-color: rgb(241, 31, 31); 
+}
+
+.transferBtn:hover {
+  background-color: rgb(2, 141, 2);
+}
+.transferBtn span {
+  font-size: 20px;
+  padding: 5px;
+  color: white;
+  border-radius: 50%;
+  background-color: rgba(0, 163, 0, 0.267);
+}
+.transferBtn p {
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  color: white;
+}
+
+.recentTransfer {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.headerbox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.headerbox p {
+  font-size: 25px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.headerbox a {
+  font-size: 15px;
+  text-transform: capitalize;
+  color: green;
+}
+
+.recentTransferBox {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  overflow-y: auto;
+  height: 200px;
+  padding-right: 8px;
+}
+
+.recentTransferCard:hover {
+  background-color: rgb(246, 245, 245);
+  border-radius: 6px;
+}
+
+.recentTransferCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px;
+  cursor: pointer;
+}
+
+.infomation {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.infomation img {
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+}
+
+.acctInfo .info {
+  gap: 8px;
+}
+.infomation .info p,
+.acctInfo > p {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.footer {
+  display: flex;
+  align-self: center;
+  width: 100%;
+  padding: 8px;
+  justify-content: center;
+  border-top: solid 2px #333;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.messageModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 500px;
+  text-align: center;
+}
+
+.modal-content h3{
+  font-size: 30px;
+  text-align: start;
+}
+
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.testModal {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 600px;
+  text-align: center;
+}
+
+.testModals {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.hidden {
+  display: none;
+}
+.error {
+  text-align: start;
+  color: red;
+  font-size: 16px;
+}

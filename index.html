@@ -1,0 +1,143 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style/styl.css" />
+    <title>FullSatack Bank</title>
+  </head>
+  <body>
+    <div class="contain">
+      <div class="box">
+        <h2>ATM Center</h2>
+        <p>Welcome Back</p>
+        <p>Input your account number and PIN to have access to your account</p>
+        <form action="">
+          <input
+            type="number"
+            id="AccNmus"
+            placeholder="Enter your account number.."
+          />
+          <span id="fillForm1"></span>
+          <input
+            type="number"
+            id="AccPin"
+            placeholder="Enter your current PIN..."
+          />
+          <span id="fillForm2"></span>
+          <p class="error" id="errorDBMgs"></p>
+          <button id="proceedBtn" type="submit">Proceed</button>
+        </form>
+      </div>
+      <div class="bankDisplay hidden">
+        <div class="details">
+          <div class="header">
+            <h3>FullSatack Bank</h3>
+            <marquee>Welcome to the bank of </marquee>
+          </div>
+          <div class="profile">
+            <div class="profileCard">
+              <div class="imgCard">
+                <img src="./images/tinubu.jpg" alt="" />
+              </div>
+            </div>
+            <div class="mainAcountBal" id="mainAcountBal">
+              <p class="acctBal">Account Balanse</p>
+              <p class="acctDetail">
+                <span id="currency"></span>
+                <span id="accountBal"></span>
+              </p>
+            </div>
+            <div class="accountAction">
+              <button class="transferBtn">
+                <span>+</span>
+                <p>Transfer</p>
+              </button>
+              <button class="transferBtn">
+                <span>+</span>
+                <p>Pay Bills</p>
+              </button>
+              <button class="transferBtn">
+                <span>+</span>
+                <p>Access Wallet</p>
+              </button>
+            </div>
+          </div>
+          <div class="recentTransfer">
+            <div class="headerbox">
+              <p>Recent transfer</p>
+              <a href="#">all transaction</a>
+            </div>
+            <div class="recentTransferBox">
+              <div class="recentTransferCard">
+                <div class="infomation">
+                  <img src="./images/tinubu.jpg" alt="" />
+                  <div class="info">
+                    <p>First Bank</p>
+                    <span>31 Sep 2025</span>
+                  </div>
+                </div>
+                <div class="acctInfo">
+                  <p class="">+#4000.00</p>
+                  <span>Money in</span>
+                </div>
+              </div>
+              <div class="recentTransferCard">
+                <div class="infomation">
+                  <img src="./images/tinubu.jpg" alt="" />
+                  <div class="info">
+                    <p>First Bank</p>
+                    <span>31 Sep 2025</span>
+                  </div>
+                </div>
+                <div class="acctInfo">
+                  <p class="">-#4000.00</p>
+                  <span>Money out</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="footer">
+            &copy; FullSatack Bank. Our bank is trusted and tested by CBN&reg;
+          </p>
+        </div>
+      </div>
+      <div id="transferModal" class="modal hidden">
+        <div class="modal-content">
+          <h3>Make a Transfer</h3>
+          <form id="transferForm">
+            <input
+              type="number"
+              id="transferAccount"
+              placeholder="Enter account number..."
+              list="accountList"
+              required
+            />
+            <datalist id="accountList"></datalist>
+            <span id="errorMgs" class="error"></span>
+            <input
+              type="number"
+              id="transferAmount"
+              placeholder="Enter amount..."
+              required
+            />
+            <input
+              type="text"
+              id="transferReason"
+              placeholder="Reason"
+            />
+            <p id="transferError" class="error"></p>
+            <button type="submit" class="okayBtn">Submit Transfer</button>
+          </form>
+          <button id="closeModal" class="transferCancelBtn">Cancel</button>
+        </div>
+      </div>
+      <div id="transferModalMsg" class="messageModal hidden ">
+        <div class="testModal">
+          <p id="testModal" class="testModals">edkls</p>
+          <button id="okayModal" class="okayBtn">Okay</button>
+        </div>
+      </div>
+    </div>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
